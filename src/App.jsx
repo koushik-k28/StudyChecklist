@@ -68,6 +68,7 @@ function App() {
     "OS",
     "CN",
     "Web Development",
+    "Others"
   ];
 
   const priorities = ["High", "Medium", "Low"];
